@@ -60,7 +60,7 @@ permalink: /
           <div class="pub-item__tags"><span class="pub-tag pub-tag--year">2026</span></div>
           <div class="pub-item__title">When Do Biological Reasoning Models Use Their Biological Inputs?</div>
           <div class="pub-item__authors"><strong>Ada Fang</strong>, Nikitha Thoduguli, Lukas Fesser, Hanlin Zhang, Sham M. Kakade, Marinka Zitnik</div>
-          <div class="pub-item__venue">In review</div>
+          <div class="pub-item__venue">ICLR 2027</div>
           <div class="pub-item__award">Invited talk at Flagship Pioneering</div>
           <div class="pub-item__links">
             <a href="https://arxiv.org/abs/2610.00898" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6zm-1 2l5 5h-5V4zm-3 8h4v2h-4v-2zm0 4h4v2h-4v-2zm-2-4h1v2H8v-2zm0 4h1v2H8v-2z"/></svg>Paper</a>

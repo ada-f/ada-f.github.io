@@ -7,7 +7,7 @@ Paper: https://arxiv.org/abs/2610.00898
 Website: https://zitniklab.hms.harvard.edu/biomirage/
 Code: https://github.com/mims-harvard/bio-mirage
 Image: biomirage.pdf
-Journal: In review
+Journal: ICLR 2027
 Note:
 
 - Invited talk at Flagship Pioneering
